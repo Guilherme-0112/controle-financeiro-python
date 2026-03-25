@@ -6,10 +6,10 @@ print(f"Bem-vindo, {nome}!")
 saldo = 0.0
 
 def adicionar_receita():
-    global saldo
-    valor = float(input("Digite o valor da receita: "))
+    global saldo 
+    valor = float(input("digite o valor da receita: "))
     saldo += valor
-    print("Receita adicionada com sucesso!")
+    print ("receita adicionada com sucesso")
 
 def remover_dinheiro():
     global saldo
@@ -21,7 +21,7 @@ def remover_dinheiro():
         print("Dinheiro removido com sucesso!")
 
 def ver_saldo():
-    print(f"Seu saldo atual é: R$ {saldo:.2f}")
+        print(f"Seu saldo atual é: R$ {saldo:.2f}")
 
 while True:
     print("\n1 - Adicionar receita")
@@ -36,7 +36,7 @@ while True:
     elif opcao == "2":
         remover_dinheiro()
     elif opcao == "3":
-        ver_saldo()
+        ver_saldo() 
     elif opcao == "4":
         print("Saindo do programa...")
         break
